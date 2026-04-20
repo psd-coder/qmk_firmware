@@ -12,7 +12,7 @@ This keymap is built against the **Keychron QMK fork** for the K8 Version 2 targ
 - `F1-F12` are on the **base layer**
 - media keys are on the **Fn layer**
 - `Caps Lock` is:
-  - **tap** → `Caps Lock`
+  - **tap** → disabled
   - **hold** → `NAV` layer
 - on the `NAV` layer:
   - `H / J / K / L` → arrow keys
